@@ -7,3 +7,7 @@
 [✦ : ˢᵗʳᵃʷᵖᵃᵍᵉ ](https://salslove.straw.page) . [ 新 ᵇᵒᵒᵏ ](https://lanceyaso.atabook.org/)
 
 ![](https://komarev.com/ghpvc/?username=lanceybro&label=kawaiilings&color=bebbc7&style=flat-square)
+
+<p align="center"><img src="https://files.catbox.moe/anlxux.png"width="255">
+
+<div align="center">
