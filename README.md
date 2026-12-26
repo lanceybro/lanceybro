@@ -11,3 +11,4 @@
 <p align="center"><img src="https://files.catbox.moe/anlxux.png"width="255">
 
 <div align="center">
+<p align="center"><sup> <ins> ᵃˡˡ ᵃʳᵗˢ ᵃʳᵉ ᶜʳᵉᵈˢ ᵗᵒ ᵐᵉ ⁽ᵉˣᶜᵉᵖᵗ ᶠᵒʳ ᵖᶠᵖ⁾ ♡ </ins> </sup>
