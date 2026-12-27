@@ -1,12 +1,30 @@
 <div align="center">
 
 <p align="center"><img src="https://files.catbox.moe/0qd5ks.PNG"width="255">
-<p align="center"><sup> <ins> lancey/sal .　❛　he/him </ins> </sup>
-<p align="center"><sup> <ins> joostjoe & nearlyavery fixation ! </ins> </sup>
+<p align="center"><sup> <b>  lancey/sal </b>.　❛　<ins> he/him </ins> </sup>
+<p align="center"><sup> <ins> joostjoe & nearlyavery </ins> fixation ! </sup>
 
 [✦ : ˢᵗʳᵃʷᵖᵃᵍᵉ ](https://salslove.straw.page) . [ 新 ᵇᵒᵒᵏ ](https://lanceyaso.atabook.org/)
 
 ![](https://komarev.com/ghpvc/?username=lanceybro&label=kawaiilings&color=bebbc7&style=flat-square)
+
+────── ﹙ ♡ ﹚──────
+
+<details>
+<summary><sup> <ins> pt titles ! </ins> </sup> </summary>
+
+<sup>  ponytown's .　❛　nearlyavery !  </sup>
+
+  [ @ᵖᵗ⁻ᵉᵛᵉʳʸᵖᵒⁿʸ ](https://github.com/pt-everypony)
+
+────── ﹙ ♡ ﹚──────
+
+<sup> ( ˶˘ ³˘)♡ oomfs !   </sup>
+
+<sup> ˢʸʳᵘᵖ, ᶜᵒᶠᶠᵉᵉ, ⁱˢʰ, ʳʸᵘᵘ, ⁿᵃᵉʳⁱˢ, ᵖʸʳᵃ, ᵏⁱʳᵃ, ˢʸᵃʳⁱⁿᵃ, </sup>
+<sup> ʲᵒʳᵈᵃⁿ, ᵛⁱʳᵘˢ, ᵏᵃʳ, ᵃˢʰᵗᵒⁿ, ᵐᵒᵒⁿ, ᶠʳᵃⁿᵏʸ, ʳⁱʳⁱ, ᶻᵉⁿ ᵃⁿᵈ ᵏⁱʳ </sup>
+
+</details>
 
 <p align="center"><img src="https://files.catbox.moe/anlxux.png"width="255">
 
