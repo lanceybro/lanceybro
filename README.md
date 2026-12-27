@@ -15,7 +15,10 @@
 
 <sup>  ponytown's .　❛　nearlyavery !  </sup>
 
-  [ @ᵖᵗ⁻ᵉᵛᵉʳʸᵖᵒⁿʸ ](https://github.com/pt-everypony)
+  [ @ᵖᵗ⁻ᵉᵛᵉʳʸᵖᵒⁿʸ ](https://github.com/pt-everypony) . [ @ᵖᵗ⁻ᶠᵃⁿᵈᵒᵐ ](https://github.com/pt-fandom) 
+
+ <p align="center"><img src="https://files.catbox.moe/4w50fk.png"width="200">
+   <p align="center"><img src="https://files.catbox.moe/u73pm2.png"width="200">
 
 ────── ﹙ ♡ ﹚──────
 
